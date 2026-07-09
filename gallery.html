@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Zilane Justitia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="index.html">Zilane Justitia</a>
+      <button class="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a class="active" href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="page-heading container">
+      <p class="eyebrow">Gallery</p>
+      <h1>Kumpulan foto pilihan</h1>
+      <p>Dua belas foto huruf dari folder image ditampilkan dalam grid responsif.</p>
+    </section>
+
+    <!-- Semua foto huruf a.jpg sampai l.jpg ditemukan saat scan folder image. -->
+    <section class="gallery-grid container" aria-label="Galeri foto Zilane">
+      <button class="gallery-item" type="button"><img src="image/a.jpg" alt="Foto galeri A"></button>
+      <button class="gallery-item" type="button"><img src="image/b.jpg" alt="Foto galeri B"></button>
+      <button class="gallery-item" type="button"><img src="image/c.jpg" alt="Foto galeri C"></button>
+      <button class="gallery-item" type="button"><img src="image/d.jpg" alt="Foto galeri D"></button>
+      <button class="gallery-item" type="button"><img src="image/e.jpg" alt="Foto galeri E"></button>
+      <button class="gallery-item" type="button"><img src="image/f.jpg" alt="Foto galeri F"></button>
+      <button class="gallery-item" type="button"><img src="image/g.jpg" alt="Foto galeri G"></button>
+      <button class="gallery-item" type="button"><img src="image/h.jpg" alt="Foto galeri H"></button>
+      <button class="gallery-item" type="button"><img src="image/i.jpg" alt="Foto galeri I"></button>
+      <button class="gallery-item" type="button"><img src="image/j.jpg" alt="Foto galeri J"></button>
+      <button class="gallery-item" type="button"><img src="image/k.jpg" alt="Foto galeri K"></button>
+      <button class="gallery-item" type="button"><img src="image/l.jpg" alt="Foto galeri L"></button>
+    </section>
+  </main>
+
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Pratinjau foto">
+    <button class="lightbox-close" type="button" aria-label="Tutup pratinjau">&times;</button>
+    <img src="" alt="">
+  </div>
+
+  <footer class="footer">
+    <p>Zilane Justitia | NIM 241330019 | Copyright &copy; 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
